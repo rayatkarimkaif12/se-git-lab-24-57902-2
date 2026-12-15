@@ -1,0 +1,12 @@
+Card Serial: T-02
+
+User Story:
+As a new user,
+I want to register an account,
+So that I can use the system.
+
+Acceptance Criteria:
+1. User can enter required registration details.
+2. User can create an account.
+3. System validates required information.
+4. System confirms successful registration.
